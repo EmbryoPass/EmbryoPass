@@ -4,9 +4,6 @@ A web system that organizes and automates the appointments and visits of the **"
 
 🏆 **2nd place, Software Development** – 12th Project Fair, FMyCB UACH (May 2025), for its impact on how the museum organizes appointments and visits.
 
-<!-- Add a screenshot: upload it to a docs/ folder and remove the comment marks below -->
-<!-- ![EmbryoPass home page](docs/home.png) -->
-
 ## The problem
 
 Every visit to the museum used to be coordinated by hand, for individual visitors and school groups alike:
@@ -59,7 +56,7 @@ EmbryoPass brings the whole process into one place.
 
 The site's interface is in Spanish.
 
-<!-- If the site is public, add the link here: **Live site:** https://... -->
+https://quixotic-veronika-uach-98c1e80d.koyeb.app/inicio
 
 ## Status
 
